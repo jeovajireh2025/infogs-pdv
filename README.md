@@ -12,13 +12,13 @@ Criado por [Guilherme Silva](https://github.com/jeovajireh2025) para substituir 
 |---|---|
 | ![Primeiro acesso](docs/01-primeiro-acesso.png) | ![Escolha do ramo](docs/02-escolha-do-ramo.png) |
 
-| Caixa | Agenda com aviso pelo WhatsApp |
+| Caixa | Produtos e serviços |
 |---|---|
-| ![Caixa](docs/03-caixa.png) | ![Agenda](docs/05-agenda.png) |
+| ![Caixa](docs/03-caixa.png) | ![Produtos e serviços](docs/05-produtos.png) |
 
 ![Dashboard](docs/04-dashboard.png)
 
-> Todos os dados das telas acima são fictícios.
+> Telas de uma lan house de exemplo. Todos os dados são fictícios.
 
 ## O que o sistema faz
 
@@ -35,7 +35,7 @@ Criado por [Guilherme Silva](https://github.com/jeovajireh2025) para substituir 
 
 ## Como foi feito
 
-- **Interface:** HTML, CSS e JavaScript puros, em um único arquivo, sem framework.
+- **Interface:** HTML, CSS e JavaScript puro (vanilla), escolhido de propósito para dominar os fundamentos da web.
 - **PDF:** jsPDF.
 - **Versão instalável:** Electron e electron-builder (instalador NSIS para Windows).
 - **Segurança de acesso:** SHA-256 com salt e iterações, feito no próprio programa.
@@ -44,6 +44,7 @@ Criado por [Guilherme Silva](https://github.com/jeovajireh2025) para substituir 
 
 ## Próximos passos
 
+- Migração para React e TypeScript, com o código separado em módulos.
 - Licença mensal com liberação automática por Pix.
 - Emissão de NFC-e por integração com um emissor.
 - Cadastro de clientes e fiado, controle de estoque, despesas e lucro.
@@ -52,3 +53,7 @@ Criado por [Guilherme Silva](https://github.com/jeovajireh2025) para substituir 
 
 Guilherme Silva, graduando em Sistemas para Internet na UESPI, Teresina - PI.
 GitHub: [@jeovajireh2025](https://github.com/jeovajireh2025)
+
+## Direitos
+
+Todos os direitos reservados. O código-fonte é privado e este projeto não é de uso livre.
