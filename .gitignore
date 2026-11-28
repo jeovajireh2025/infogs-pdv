@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.*
+.vercel/
+desktop/app/jspdf.umd.min.js
+*.log
